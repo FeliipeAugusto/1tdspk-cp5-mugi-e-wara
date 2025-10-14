@@ -30,6 +30,7 @@ function Menu() {
 function Destaque() {
   return (
     <section className="my-8 p-4 bg-gray-700 rounded">
+      <p className="text-2xl font-bold- text-center text-purple-400">NOTÍCIA DESTAQUE</p>
       <img src="https://assets.xboxservices.com/assets/c3/ba/c3badfea-655f-4ddb-a037-704e5cf27930.jpg?n=488123_GLP-Page-Hero-1084_1920x1080.jpg" alt="Silksong" className="w-500 h-175"/>
       <div className="informacoes-destaque">
         <h2 className="text-xl font-bold mb-2 text-purple-500">HOLLOW KNGHT: SILKSONG, O NOVO JOGO DA TEAM CHERRY BATE MAIS DE 500.000,00 USUÁRIOS JOGANDO AO MESMO TEMPO NA STEAM</h2>
@@ -59,20 +60,15 @@ function UltimasNoticias() {
     <section className="ultimas">
       <h2 className="text-lg font-bold mb-2">Últimas notícias</h2>
       <div className="filtros">
-        <button className="ativo">Todas</button>
-        <button>PC</button>
-        <button>Consoles</button>
-        <button>Mobile</button>
-        <button>Cadastrar notícias</button>
       </div>
 
-      <div className="noticias">
+      <div className="text-2xl font-bold- text-center text-purple-400">
         <Card
           categoria="PC"
-          titulo="Título notícia PC"
+          titulo="Baldur's Gate 3 continua dominando premiações e recebe grande atualização"
           texto="Texto notícia PC"
           tempo="Tempo postado"
-          imagem="imagenspc1.jpg"
+          imagem="https://images.gog-statics.com/0a805be8cf3d0848483595fb492b2f99d6def432e2fb9ed42c029cb38f9ccfdd.jpg"
         />
         <Card
           categoria="Console"
