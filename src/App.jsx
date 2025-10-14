@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Menu() {
   return (
@@ -16,11 +17,11 @@ function Menu() {
 
       <nav className="flex items-center justify-center">
         <ul className="flex gap-10 list-none">
-          <li><a href="/" className="hover:text-purple-500">Início</a></li>
-          <li><a href="/pc" className="hover:text-purple-500">PC</a></li>
-          <li><a href="/consoles" className="hover:text-purple-500">Consoles</a></li>
-          <li><a href="/mobile" className="hover:text-purple-500">Mobile</a></li>
-          <li><a href="/cadastro" className="hover:text-purple-500">Cadastrar notícias</a></li>
+          <li><Link to="/" className="hover:text-purple-500">Início</Link></li>
+          <li><Link to="/pc" className="hover:text-purple-500">PC</Link></li>
+          <li><Link to="/consoles" className="hover:text-purple-500">Consoles</Link></li>
+          <li><Link to="/mobile" className="hover:text-purple-500">Mobile</Link></li>
+          <li><Link to="/cadastro" className="hover:text-purple-500">Cadastrar notícias</Link></li>
         </ul>
       </nav>
     </header>

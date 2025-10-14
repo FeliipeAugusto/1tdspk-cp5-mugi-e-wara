@@ -4,11 +4,16 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import "./index.css";
 import React from "react";
 import App from "./App.jsx";
+import Pc from "./paginas/Pc.jsx";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <App />,
+  },
+{
+    path: "/pc",
+    element: <Pc />, 
   },
 ]);
 
