@@ -1,18 +1,24 @@
-import React from 'react';
-import Navbar from './components/Navbar';
-import './App.css';
+import React from "react";
 
-
-
-function Navbar() {
+function Menu() {
   return (
     <nav className="menu">
       <ul>
-        <li><a href="/">Início</a></li>
-        <li><a href="/pc">PC</a></li>
-        <li><a href="/consoles">Consoles</a></li>
-        <li><a href="/mobile">Mobile</a></li>
-        <li><a href="/cadastro">Cadastrar notícias</a></li>
+        <li>
+          <a href="/">Início</a>
+        </li>
+        <li>
+          <a href="/pc">PC</a>
+        </li>
+        <li>
+          <a href="/consoles">Consoles</a>
+        </li>
+        <li>
+          <a href="/mobile">Mobile</a>
+        </li>
+        <li>
+          <a href="/cadastro">Cadastrar notícias</a>
+        </li>
       </ul>
     </nav>
   );
@@ -22,64 +28,96 @@ function Destaque() {
   return (
     <section className="destaque">
       <img src="imagens/destaque.jpg" alt="Imagem destaque" />
-      <div className="destaque-info">
+      <div className="informacoes-destaque">
         <span className="tag">destaque</span>
-        <h2>titulo noticia</h2>
-        <p>texto noticia</p>
-        <p className="info-extra">tempo postado</p>
+        <h2>Título notícia</h2>
+        <p>Texto notícia</p>
+        <p className="info-extra">Tempo postado</p>
       </div>
     </section>
   );
 }
 
-      <section className="ultimas">
-        <h2>últimas notícias</h2>
-        <div className="filtos">
-          <button className="ativo">todas</button>
-          <button>PC</button>
-          <button>Consoles</button>
-          <button>Mobile</button>
-          <button>Cadastrar notícias</button>
-        </div>
-
-        <div className="noticias">
-          <article className="card pc">
-            <img src="imagenspc1.jpg" alt="imagem noticia PC" />
-            <div className="card-info">
-              <span className="tag">PC</span>
-              <h3>titulo noticia PC</h3>
-              <p>texto noticia PC</p>
-              <p className="info-extra">tempo postado</p>
-            </div>
-          </article>
-
-          <article className="card console">
-            <img src="imagensconsole1.jpg" alt="imagem noticia console" />
-            <div className="card-info">
-              <span className="tag">Console</span>
-              <h3>titulo noticia console</h3>
-              <p>texto noticia console</p>
-              <p className="info-extra">tempo postado</p>
-            </div>
-          </article>
-
-          <article className="card mobile">
-            <img src="imagensmobile1.jpg" alt="imagem noticia mobile" />
-            <div className="card-info">
-              <span className="tag">Mobile</span>
-              <h3>titulo noticia mobile</h3>
-              <p>texto noticia mobile</p>
-              <p className="info-extra">tempo postado</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <footer>
-        <p>© 2024 SuperNova News. All rights reserved.</p>
-      </footer>
-        </div>
-    );
+function Card({ categoria, titulo, texto, tempo, imagem }) {
+  return (
+    <article className={`card ${categoria.toLowerCase()}`}>
+      <img src={imagem} alt={`Imagem notícia ${categoria}`} />
+      <div className="informacoes-card">
+        <span className="tag">{categoria}</span>
+        <h3>{titulo}</h3>
+        <p>{texto}</p>
+        <p className="info-extra">{tempo}</p>
+      </div>
+    </article>
+  );
 }
 
-    
+function UltimasNoticias() {
+  return (
+    <section className="ultimas">
+      <h2>Últimas notícias</h2>
+      <div className="filtros">
+        <button className="ativo">Todas</button>
+        <button>PC</button>
+        <button>Consoles</button>
+        <button>Mobile</button>
+        <button>Cadastrar notícias</button>
+      </div>
+
+      <div className="noticias">
+        <Card
+          categoria="PC"
+          titulo="Título notícia PC"
+          texto="Texto notícia PC"
+          tempo="Tempo postado"
+          imagem="imagenspc1.jpg"
+        />
+        <Card
+          categoria="Console"
+          titulo="Título notícia Console"
+          texto="Texto notícia Console"
+          tempo="Tempo postado"
+          imagem="imagensconsole1.jpg"
+        />
+        <Card
+          categoria="Mobile"
+          titulo="Título notícia Mobile"
+          texto="Texto notícia Mobile"
+          tempo="Tempo postado"
+          imagem="imagensmobile1.jpg"
+        />
+      </div>
+    </section>
+  );
+}
+
+function Footer() {
+  return (
+    <footer>
+      <p>© 2024 SuperNova News. Todos os direitos reservados.</p>
+    </footer>
+  );
+}
+
+function App() {
+  return (
+    <div>
+      <header>
+        <div className="logo">
+          <img
+            src="https://images.vexels.com/media/users/3/208298/isolated/preview/288f9cd4b6ae6ed6eaa8a4b3a4bfca65-icone-de-joystick-de-jogador.png"
+            alt="Logo SuperNova News"
+          />
+          <h1>SuperNova News</h1>
+        </div>
+        <Menu />
+      </header>
+
+      <Destaque />
+      <UltimasNoticias />
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
