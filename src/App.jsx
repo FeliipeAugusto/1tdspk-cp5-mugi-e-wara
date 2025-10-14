@@ -31,7 +31,7 @@ function Destaque() {
   return (
     <section className="my-8 p-4 bg-gray-700 rounded">
       <p className="text-2xl font-bold- text-center text-purple-400">NOTÍCIA DESTAQUE</p>
-      <img src="https://assets.xboxservices.com/assets/c3/ba/c3badfea-655f-4ddb-a037-704e5cf27930.jpg?n=488123_GLP-Page-Hero-1084_1920x1080.jpg" alt="Silksong" className="w-500 h-175"/>
+      <img src="https://assets.xboxservices.com/assets/c3/ba/c3badfea-655f-4ddb-a037-704e5cf27930.jpg?n=488123_GLP-Page-Hero-1084_1920x1080.jpg" alt="Silksong" className="w-400 h-175 block mx-auto"/>
       <div className="informacoes-destaque">
         <h2 className="text-xl font-bold mb-2 text-purple-500">HOLLOW KNGHT: SILKSONG, O NOVO JOGO DA TEAM CHERRY BATE MAIS DE 500.000,00 USUÁRIOS JOGANDO AO MESMO TEMPO NA STEAM</h2>
         <p>Lançado em 4 de setembro de 2025, após seis anos de desenvolvimento, Hollow Knight: Silksong chegou com força total. O aguardado título da Team Cherry registrou mais de 500 mil jogadores simultâneos apenas na Steam, tornando-se um dos maiores lançamentos independentes da história da plataforma.</p>
@@ -55,39 +55,22 @@ function Card({ categoria, titulo, texto, tempo, imagem }) {
   );
 }
 
-function UltimasNoticias() {
+function PCinicio() {
   return (
-    <section className="ultimas">
-      <h2 className="text-lg font-bold mb-2">Últimas notícias</h2>
-      <div className="filtros">
-      </div>
-
-      <div className="text-2xl font-bold- text-center text-purple-400">
-        <Card
-          categoria="PC"
-          titulo="Baldur's Gate 3 continua dominando premiações e recebe grande atualização"
-          texto="Texto notícia PC"
-          tempo="Tempo postado"
-          imagem="https://images.gog-statics.com/0a805be8cf3d0848483595fb492b2f99d6def432e2fb9ed42c029cb38f9ccfdd.jpg"
-        />
-        <Card
-          categoria="Console"
-          titulo="Título notícia Console"
-          texto="Texto notícia Console"
-          tempo="Tempo postado"
-          imagem="imagensconsole1.jpg"
-        />
-        <Card
-          categoria="Mobile"
-          titulo="Título notícia Mobile"
-          texto="Texto notícia Mobile"
-          tempo="Tempo postado"
-          imagem="imagensmobile1.jpg"
-        />
+    <section className="my-8 p-4 bg-gray-700 rounded">
+            <p className="text-2xl font-bold- text-center text-purple-400">NOTÍCIA PC</p>
+      <img src="https://image.api.playstation.com/vulcan/ap/rnd/202308/1519/95cce955dc59d04e2ea5ab624a823ace14e9c5f7e24dfb8f.png" alt="Baldurs Gate III" className="w-400 h-175 block mx-auto"/>
+      <div className="informacoes-destaque">
+        <h2 className="text-xl font-bold mb-2 text-purple-500">BALDUR'S GATE 3 RECEBE ATUALIZAÇÃO COM CROSSPLAY E NOVAS SUBCLASSES</h2>
+        <p>Lançado em 4 de setembro de 2025, após seis anos de desenvolvimento, Hollow Knight: Silksong chegou com força total. O aguardado título da Team Cherry registrou mais de 500 mil jogadores simultâneos apenas na Steam, tornando-se um dos maiores lançamentos independentes da história da plataforma.</p>
+        <p className="info-extra text-purple-300">11/10/2025</p>
       </div>
     </section>
   );
 }
+
+
+
 
 function Footer() {
   return (
@@ -108,7 +91,7 @@ function App() {
         <Menu />
       </header>
       <Destaque />
-      <UltimasNoticias />
+      <PCinicio />
       <Footer />
     </div>
   );
