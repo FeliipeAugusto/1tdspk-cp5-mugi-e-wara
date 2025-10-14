@@ -27,7 +27,7 @@ function Menu() {
     </header>
   );
 }
-
+  
 function Destaque() {
   return (
     <section className="my-8 p-4 bg-gray-700 rounded">
@@ -99,5 +99,6 @@ function App() {
     </div>
   );
 }
+
 
 export default App;
