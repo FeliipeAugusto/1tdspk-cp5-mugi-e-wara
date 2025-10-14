@@ -2,25 +2,39 @@ import React from "react";
 
 function Menu() {
   return (
-    <nav className="bg-black h-20 flex items-center justify-center">
-      <ul className="gap-8 list-none">
-        <li><a href="/" className="hover:text-purple">Início</a></li>
-        <li><a href="/pc" className="hover:text-purple-500">PC</a></li>
-        <li><a href="/consoles" className="hover:text-purple-500">Consoles</a></li>
-        <li><a href="/mobile" className="hover:text-purple-500">Mobile</a></li>
-        <li><a href="/cadastro" className="hover:text-purple-500">Cadastrar notícias</a></li>
-      </ul>
-    </nav>
+
+    <header className="bg-[#201f1f] text-white h-20 px-[550px] shadow-md shadow-purple-600 flex justify-between items-center">
+      <div className="logo flex items-center gap-2.5">
+        <img
+          src="https://images.vexels.com/media/users/3/208298/isolated/preview/288f9cd4b6ae6ed6eaa8a4b3a4bfca65-icone-de-joystick-de-jogador.png"
+          alt="Logo"
+          className="w-11 h-11 object-contain"
+        />
+        <h1 className="text-[22px] font-semibold">
+          SuperNova <span className="text-[#7a2cff]">News</span>
+        </h1>
+      </div>
+
+      <nav className="flex items-center justify-center">
+        <ul className="flex gap-10 list-none">
+          <li><a href="/" className="hover:text-purple-500">Início</a></li>
+          <li><a href="/pc" className="hover:text-purple-500">PC</a></li>
+          <li><a href="/consoles" className="hover:text-purple-500">Consoles</a></li>
+          <li><a href="/mobile" className="hover:text-purple-500">Mobile</a></li>
+          <li><a href="/cadastro" className="hover:text-purple-500">Cadastrar notícias</a></li>
+        </ul>
+      </nav>
+    </header>
   );
 }
 
 function Destaque() {
   return (
-    <section className="destaque">
+    <section className="my-8 p-4 bg-gray-700 rounded">
       <img src="imagens/destaque.jpg" alt="Imagem destaque" />
       <div className="informacoes-destaque">
         <span className="tag">destaque</span>
-        <h2>Título notícia</h2>
+        <h2 className="text-xl font-bold mb-2">Título notícia</h2>
         <p>Texto notícia</p>
         <p className="info-extra">Tempo postado</p>
       </div>
@@ -32,9 +46,9 @@ function Card({ categoria, titulo, texto, tempo, imagem }) {
   return (
     <article className={`card ${categoria.toLowerCase()}`}>
       <img src={imagem} alt={`Imagem notícia ${categoria}`} />
-      <div className="informacoes-card">
+      <div className="bg-gray-800 p-4 rounded mb-4">
         <span className="tag">{categoria}</span>
-        <h3>{titulo}</h3>
+        <h3 className="font-bold">{titulo}</h3>
         <p>{texto}</p>
         <p className="info-extra">{tempo}</p>
       </div>
@@ -45,7 +59,7 @@ function Card({ categoria, titulo, texto, tempo, imagem }) {
 function UltimasNoticias() {
   return (
     <section className="ultimas">
-      <h2>Últimas notícias</h2>
+      <h2 className="text-lg font-bold mb-2">Últimas notícias</h2>
       <div className="filtros">
         <button className="ativo">Todas</button>
         <button>PC</button>
@@ -95,8 +109,6 @@ function App() {
       <header>
         <div className="logo">
           <img
-            src="https://images.vexels.com/media/users/3/208298/isolated/preview/288f9cd4b6ae6ed6eaa8a4b3a4bfca65-icone-de-joystick-de-jogador.png"
-            alt="Logo SuperNova News"
           />
           <h1>SuperNova News</h1>
         </div>
