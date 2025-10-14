@@ -25,6 +25,15 @@
   object-fit: contain;
 }
 
+.logo h1 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.logo span {
+  color: #7a2cff;
+}
+
 .menu ul {
   list-style: none;
   display: flex;
