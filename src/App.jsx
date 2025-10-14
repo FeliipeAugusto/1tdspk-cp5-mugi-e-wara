@@ -112,7 +112,6 @@ function App() {
         </div>
         <Menu />
       </header>
-
       <Destaque />
       <UltimasNoticias />
       <Footer />
