@@ -5,6 +5,14 @@ import "./index.css";
 import React from "react";
 import App from "./App.jsx";
 import Pc from "./paginas/Pc.jsx";
+import Mobile from "./paginas/Mobile.jsx";
+
+
+
+
+
+
+
 
 const router = createBrowserRouter([
   {
@@ -15,6 +23,11 @@ const router = createBrowserRouter([
     path: "/pc",
     element: <Pc />, 
   },
+{
+    path: "/mobile",
+    element: <Mobile />, 
+  },
+
 ]);
 
 createRoot(document.getElementById("root")).render(
