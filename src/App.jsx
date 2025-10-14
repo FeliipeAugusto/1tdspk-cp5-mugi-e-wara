@@ -2,7 +2,6 @@ import React from "react";
 
 function Menu() {
   return (
-
     <header className="bg-[#201f1f] text-white h-20 px-[550px] shadow-md shadow-purple-600 flex justify-between items-center">
       <div className="logo flex items-center gap-2.5">
         <img
@@ -31,10 +30,10 @@ function Menu() {
 function Destaque() {
   return (
     <section className="my-8 p-4 bg-gray-700 rounded">
-      <img src="imagens/destaque.jpg" alt="Imagem destaque" />
+      <img src="https://assets.xboxservices.com/assets/c3/ba/c3badfea-655f-4ddb-a037-704e5cf27930.jpg?n=488123_GLP-Page-Hero-1084_1920x1080.jpg" alt="Silksong" className="w-500 h-175"/>
       <div className="informacoes-destaque">
-        <span className="tag">destaque</span>
-        <h2 className="text-xl font-bold mb-2">Título notícia</h2>
+        <span className="tag">HOLLOW KNGHT: SILKSONG</span>
+        <h2 className="text-xl font-bold mb-2">HOLLOW KNGHT: SILKSONG, O NOVO JOGO DA TEAM CHERRY BATE MAIS DE 500.000,00 USUÁRIOS JOGANDO AO MESMO TEMPO NA STEAM</h2>
         <p>Texto notícia</p>
         <p className="info-extra">Tempo postado</p>
       </div>
@@ -110,7 +109,6 @@ function App() {
         <div className="logo">
           <img
           />
-          <h1>SuperNova News</h1>
         </div>
         <Menu />
       </header>
