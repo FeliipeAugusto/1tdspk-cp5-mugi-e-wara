@@ -7,7 +7,7 @@ function Mobile() {
       <div className="informacoes-destaque">
         <h2 className="text-xl font-bold mb-2 text-purple-500">Clash Royale retorna à rotina de muitos jogadores com atualização de outubro de 2025</h2>
         <p>Depois de algum tempo afastados, muitos jogadores voltaram a se dedicar ao Clash Royale com a chegada da atualização de outubro de 2025. Novas evoluções de cartas, mudanças no sistema de baús e reformulação dos campeões chamaram atenção e fizeram antigos fãs retomarem suas estratégias e duelos. Além disso, o balanceamento de mais de 40 cartas trouxe desafios renovados, tornando o jogo competitivo e divertido novamente. A atualização, que também trouxe recompensas diárias e melhorias na interface, incentivou os jogadores a reabrir o app e mergulhar nas batalhas de torre mais populares do cenário mobile.</p>
-        <p className="info-extra text-purple-300">20.03.2025</p>
+        <p className="info-extra text-purple-300">06.10.2025</p>
       </div>
     </section>
   );

@@ -6,7 +6,7 @@ import React from "react";
 import App from "./App.jsx";
 import Pc from "./paginas/Pc.jsx";
 import Mobile from "./paginas/Mobile.jsx";
-
+import Consoles from "./paginas/Consoles.jsx";
 
 
 
@@ -26,6 +26,10 @@ const router = createBrowserRouter([
 {
     path: "/mobile",
     element: <Mobile />, 
+  },
+{
+    path: "/consoles",
+    element: <Consoles />, 
   },
 
 ]);
