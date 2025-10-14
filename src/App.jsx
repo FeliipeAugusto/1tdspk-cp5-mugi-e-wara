@@ -32,10 +32,9 @@ function Destaque() {
     <section className="my-8 p-4 bg-gray-700 rounded">
       <img src="https://assets.xboxservices.com/assets/c3/ba/c3badfea-655f-4ddb-a037-704e5cf27930.jpg?n=488123_GLP-Page-Hero-1084_1920x1080.jpg" alt="Silksong" className="w-500 h-175"/>
       <div className="informacoes-destaque">
-        <span className="tag">HOLLOW KNGHT: SILKSONG</span>
-        <h2 className="text-xl font-bold mb-2">HOLLOW KNGHT: SILKSONG, O NOVO JOGO DA TEAM CHERRY BATE MAIS DE 500.000,00 USUÁRIOS JOGANDO AO MESMO TEMPO NA STEAM</h2>
-        <p>Texto notícia</p>
-        <p className="info-extra">Tempo postado</p>
+        <h2 className="text-xl font-bold mb-2 text-purple-500">HOLLOW KNGHT: SILKSONG, O NOVO JOGO DA TEAM CHERRY BATE MAIS DE 500.000,00 USUÁRIOS JOGANDO AO MESMO TEMPO NA STEAM</h2>
+        <p>Lançado em 4 de setembro de 2025, após seis anos de desenvolvimento, Hollow Knight: Silksong chegou com força total. O aguardado título da Team Cherry registrou mais de 500 mil jogadores simultâneos apenas na Steam, tornando-se um dos maiores lançamentos independentes da história da plataforma.</p>
+        <p className="info-extra text-purple-300">11/10/2025</p>
       </div>
     </section>
   );
