@@ -2,23 +2,13 @@ import React from "react";
 
 function Menu() {
   return (
-    <nav className="menu">
-      <ul>
-        <li>
-          <a href="/">Início</a>
-        </li>
-        <li>
-          <a href="/pc">PC</a>
-        </li>
-        <li>
-          <a href="/consoles">Consoles</a>
-        </li>
-        <li>
-          <a href="/mobile">Mobile</a>
-        </li>
-        <li>
-          <a href="/cadastro">Cadastrar notícias</a>
-        </li>
+    <nav className="bg-black h-20 flex items-center justify-center">
+      <ul className="gap-8 list-none">
+        <li><a href="/" className="hover:text-purple">Início</a></li>
+        <li><a href="/pc" className="hover:text-purple-500">PC</a></li>
+        <li><a href="/consoles" className="hover:text-purple-500">Consoles</a></li>
+        <li><a href="/mobile" className="hover:text-purple-500">Mobile</a></li>
+        <li><a href="/cadastro" className="hover:text-purple-500">Cadastrar notícias</a></li>
       </ul>
     </nav>
   );
