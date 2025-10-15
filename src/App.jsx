@@ -1,7 +1,8 @@
 
-import React  from "react";
+import React, {useContext} from "react";
 import { Link } from "react-router-dom";
 import Cadastro from "./paginas/Cadastro.jsx";
+import { NoticiasContext } from "./componentes/NoticiasContext.jsx";  
 
 function Destaque() {
   return (
@@ -32,12 +33,31 @@ function Card({ categoria, titulo, texto, tempo, imagem }) {
 }
 
 
-
-
 export default function App() {
+  const { noticias } = useContext (NoticiasContext);
+
   return (
-    <div>
+    <div className="p-4 text-white">
       <Destaque />
+      <h2 className="text-purple-400 text-xl mt-8 mb-4 text-center">
+        Notícias Recentes!
+      </h2>
+      <div className="grid gap-4">
+        {noticias.length === 0 ? (
+          <p className="text-gray-400 text-center">
+            Nenhuma notícia cadastrada ainda.
+          </p>
+        ) : (
+          noticias.map((n, i) => (
+            <div key={i} className="bg-gray-800 p-4 rounded">
+              <img src={n.imagem} alt={n.titulo} className="rounded mb-2 w-full h-auto" />
+              <h3 className="text-purple-500 text-lg font-bold">{n.titulo}</h3>
+              <p>{n.conteudo}</p>
+              <p className="text-sm text-gray-400">{n.data}</p>
+            </div>
+          ))
+        )}
+      </div>
     </div>
   );
 }
