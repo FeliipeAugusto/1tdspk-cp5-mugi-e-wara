@@ -10,6 +10,8 @@ import Pc from "./paginas/Pc.jsx";
 import Mobile from "./paginas/Mobile.jsx";
 import Consoles from "./paginas/Consoles.jsx";
 import Cadastro from "./paginas/Cadastro.jsx";
+import { NoticiasProvider } from "./componentes/NoticiasContext.jsx";
+
 
 const router = createBrowserRouter([
   {
@@ -26,6 +28,8 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <NoticiasProvider>
+      <RouterProvider router={router} />
+    </NoticiasProvider>
   </StrictMode>
 );

@@ -1,7 +1,12 @@
 import React from "react";
+import {useContext} from "react";
 import { useForm } from "react-hook-form";
+import { NoticiasContext } from "../componentes/NoticiasContext.jsx";
+
 
 export default function Cadastro() {
+  const { adicionarNoticia } = useContext(NoticiasContext);
+  const navigate = useNavigate();
   const {
     register,
     handleSubmit,
@@ -10,12 +15,17 @@ export default function Cadastro() {
   } = useForm();
 
   const onSubmit = (data) => {
-    console.log("Notícia cadastrada:", data);
-    alert(
-      `Notícia cadastrada!\nTítulo: ${data.titulo}\nConteúdo: ${data.conteudo}`
-    );
+    const novaNoticia = {
+      titulo: data.titulo,
+      conteudo: data.conteudo,
+      imagem: data.imagem,
+      data: new Date().toLocaleDateString(),
+    };
+    adicionarNoticia(novaNoticia);
     reset();
+    navigate("/");
   };
+
 
   return (
     <div className="p-6 text-white bg-gray-800 rounded my-8 max-w-md mx-auto">
@@ -41,7 +51,16 @@ export default function Cadastro() {
         {errors.conteudo && (
           <span className="text-red-500">{errors.conteudo.message}</span>
         )}
-
+        
+        <input
+          {...register("imagem", { required: "URL da imagem é obrigatória" })}
+          placeholder="URL da imagem"
+          className="p-2 rounded bg-gray-700 border border-gray-600 text-white"
+        />
+         {errors.imagem && (
+          <span className="text-red-500">{errors.imagem.message}</span>
+        )}
+        
         <button
           type="submit"
           className="bg-purple-600 hover:bg-purple-500 p-2 rounded"
