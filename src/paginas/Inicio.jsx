@@ -3,12 +3,12 @@ import { NoticiasContext } from "../context/NoticiasContext";
 
 function Destaque() {
   return (
-    <section className="my-8 p-4 bg-gray-700 rounded">
+    <section className="my-8 p-4 bg-gray-700 rounded-xl">
       <p className="text-2xl font-bold text-center text-purple-400">NOTÍCIA DESTAQUE</p>
       <img
         src="https://assets.xboxservices.com/assets/c3/ba/c3badfea-655f-4ddb-a037-704e5cf27930.jpg?n=488123_GLP-Page-Hero-1084_1920x1080.jpg"
         alt="Silksong"
-        className="w-full h-auto block mx-auto rounded"
+        className="w-full h-auto block mx-auto rounded-xl"
       />
       <div className="informacoes-destaque">
         <h2 className="text-xl font-bold mb-2 text-purple-500">
