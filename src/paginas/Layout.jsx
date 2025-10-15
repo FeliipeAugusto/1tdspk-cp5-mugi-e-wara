@@ -1,6 +1,7 @@
 import React from "react";
 import { Outlet } from "react-router-dom"; 
-import App from "../App.jsx";
+import Menu from "../paginas/Menu.jsx";
+import Footer from "../paginas/Footer.jsx";
 
 export default function Layout() {
   return (

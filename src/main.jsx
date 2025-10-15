@@ -4,6 +4,8 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import "./index.css";
 import React from "react";
 
+
+
 import Layout from "./paginas/Layout.jsx";
 import App from "./App.jsx";
 import Pc from "./paginas/Pc.jsx";
