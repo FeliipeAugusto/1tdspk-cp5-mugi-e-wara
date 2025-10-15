@@ -4,9 +4,7 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import "./index.css";
 import React from "react";
 
-
-
-import Layout from "./paginas/Layout.jsx";
+import Layout from "./componentes/Layout.jsx";
 import App from "./App.jsx";
 import Pc from "./paginas/Pc.jsx";
 import Mobile from "./paginas/Mobile.jsx";
@@ -15,13 +13,13 @@ import Cadastro from "./paginas/Cadastro.jsx";
 
 const router = createBrowserRouter([
   {
-    element: <Layout />, 
+    element: <Layout />,
     children: [
-  { path: "/", element: <App /> },
-  { path: "/pc", element: <Pc /> },
-  { path: "/mobile", element: <Mobile /> },
-  { path: "/consoles", element: <Consoles /> },
-  { path: "/cadastro", element: <Cadastro /> },
+      { path: "/", element: <App /> },
+      { path: "/pc", element: <Pc /> },
+      { path: "/mobile", element: <Mobile /> },
+      { path: "/consoles", element: <Consoles /> },
+      { path: "/cadastro", element: <Cadastro /> },
     ],
   },
 ]);
